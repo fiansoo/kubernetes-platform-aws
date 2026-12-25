@@ -1,2 +1,32 @@
-# kubernetes-platform-aws
-Self-managed Kubernetes platform on AWS using Terraform, K3s and Argo CD, with automated provisioning, GitOps deployments, infrastructure testing and failure recovery.
+# Kubernetes Platform on AWS
+
+A self-managed Kubernetes platform for deploying,
+monitoring and recovering containerized applications.
+
+## Architecture
+
+[Architecture diagram]
+
+## Engineering challenges
+
+## Quick start
+
+## Infrastructure provisioning
+
+## Cluster configuration
+
+## GitOps deployment
+
+## Automated testing
+
+## Failure and recovery experiments
+
+## Performance and cost measurements
+
+## Security controls
+
+## Architecture decisions
+
+## Limitations
+
+## Future improvements
