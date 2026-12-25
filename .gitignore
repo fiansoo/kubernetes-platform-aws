@@ -1,18 +1,30 @@
-# Build and Release Folders
-bin-debug/
-bin-release/
-[Oo]bj/
-[Bb]in/
+# Local .terraform directories anywhere in the repo
+**/.terraform/
 
-# Other files and folders
-.settings/
+# Terraform state files anywhere (local/fallback/backups)
+**/*.tfstate
+**/*.tfstate.*
 
-# Executables
-*.swf
-*.air
-*.ipa
-*.apk
+# Saved binary plan files anywhere
+**/*.tfplan
+**/*tfplan*
 
-# Project files, i.e. `.project`, `.actionScriptProperties` and `.flexProperties`
-# should NOT be excluded as they contain compiler settings and other important
-# information for Eclipse / Flash Builder.
+# State lock info files anywhere
+**/.terraform.tfstate.lock.info
+
+# Crash logs anywhere
+**/crash.log
+**/crash.*.log
+
+# Variable files (keep *.tfvars.json.example if you use committed examples)
+**/*.tfvars
+**/*.tfvars.json
+!**/*.tfvars.example
+
+# Override files
+**/*_override.tf
+**/*_override.tf.json
+
+# CLI configuration files
+**/.terraformrc
+**/terraform.rc
