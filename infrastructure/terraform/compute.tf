@@ -10,6 +10,7 @@ resource "aws_instance" "master_server" {
       aws_region     = var.aws_region
     }
   )
+  iam_instance_profile = aws_iam_instance_profile.k3s_node["server"].name
   tags = merge(local.common_tags, {
     Name = "loginS"
     Role = "server"
@@ -17,11 +18,11 @@ resource "aws_instance" "master_server" {
 }
 
 resource "aws_instance" "agent_server" {
-  ami           = data.aws_ami.ubuntu.id
-  subnet_id     = aws_subnet.private_subnet.id
-  instance_type = var.instance_type
-  private_ip    = "10.42.1.111"
-
+  ami                  = data.aws_ami.ubuntu.id
+  subnet_id            = aws_subnet.private_subnet.id
+  instance_type        = var.instance_type
+  private_ip           = "10.42.1.111"
+  iam_instance_profile = aws_iam_instance_profile.k3s_node["agent"].name
   user_data = templatefile(
     "${path.module}/../../provisioning/scripts/install-agent.sh",
     {
