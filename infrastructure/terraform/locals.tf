@@ -7,3 +7,6 @@ locals {
     Owner       = "fiansoo"
   }
 }
+locals {
+  agent_token_parameter = "/k3s/loginS/node-token"
+}
