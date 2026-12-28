@@ -9,6 +9,7 @@ resource "aws_instance" "master_server" {
     {
       parameter_name = local.agent_token_parameter
       aws_region     = var.aws_region
+      node_name      = "loginS"
     }
   )
   iam_instance_profile = aws_iam_instance_profile.k3s_node["server"].name
@@ -31,6 +32,7 @@ resource "aws_instance" "agent_server" {
       parameter_name = local.agent_token_parameter
       aws_region     = var.aws_region
       server_ip      = aws_instance.master_server.private_ip
+      node_name      = "loginSW"
     }
   )
   tags = merge(local.common_tags, {
