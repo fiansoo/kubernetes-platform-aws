@@ -1,13 +1,13 @@
 variable "vpc_cidr" {
   description = "IPv4 CIDR block for the Kubernetes VPC"
   type        = string
-  default     = "10.0.0.0/16"
+  default     = "10.42.0.0/16"
 }
 
 variable "subnet_cidr" {
   description = "IPv4 CIDR block for Kubernetes nodes"
   type        = string
-  default     = "10.0.1.0/24"
+  default     = "10.42.1.0/24"
 }
 
 variable "instance_type" {
